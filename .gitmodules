@@ -3,4 +3,4 @@
   url = https://github.com/one-work/dummy.git
 [submodule "docker"]
 	path = docker
-	url = https://github.com/work-design/docker.git
+	url = ../docker.git
